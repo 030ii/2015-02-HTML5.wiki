@@ -1,4 +1,3 @@
-# load vs DOMContentLoaded
 #### load 이벤트
 ```javascript
  window.addEventListener("load", fp);
